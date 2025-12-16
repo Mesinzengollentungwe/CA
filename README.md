@@ -42,3 +42,7 @@ custom css
  #development tools
  vs code - code editor
  react development tool
+NAME: NTUNGWE MESINZE NGOLLE
+DEPARTMENT SWE
+SCHOOL: YIBS
+CAMPUS:A
